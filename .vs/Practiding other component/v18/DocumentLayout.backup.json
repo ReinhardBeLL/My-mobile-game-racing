@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZUKad\\Practiding other component\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93B22959-C1F7-0259-DA84-C7160C402BC2}|Assembly-CSharp.csproj|c:\\users\\zukad\\practiding other component\\assets\\scripts\\carcontrolscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93B22959-C1F7-0259-DA84-C7160C402BC2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\carcontrolscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarControlScript.cs",
+              "DocumentMoniker": "C:\\Users\\ZUKad\\Practiding other component\\Assets\\Scripts\\CarControlScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CarControlScript.cs",
+              "ToolTip": "C:\\Users\\ZUKad\\Practiding other component\\Assets\\Scripts\\CarControlScript.cs*",
+              "RelativeToolTip": "Assets\\Scripts\\CarControlScript.cs*",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:42:16.752Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
