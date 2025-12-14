@@ -8,6 +8,9 @@ UserSettings/
 
 .vscode/
 .idea/
+.vs/
+.utmp/
+
 
 *.csproj
 *.sln
